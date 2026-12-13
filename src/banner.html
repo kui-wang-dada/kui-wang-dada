@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../tianda-home/node_modules/@fontsource/noto-sans-sc/400.css">
+<link rel="stylesheet" href="../../tianda-home/node_modules/@fontsource/noto-sans-sc/700.css">
+<link rel="stylesheet" href="../../tianda-home/node_modules/@fontsource/noto-sans-sc/900.css">
+<link rel="stylesheet" href="../../tianda-home/node_modules/@fontsource/jetbrains-mono/400.css">
+<link rel="stylesheet" href="../../tianda-home/node_modules/@fontsource/jetbrains-mono/500.css">
+<style>
+  :root{
+    --text:#F6F1EE; --text2:#CBC1C7; --text3:#A89BA8;
+    --accent:#FF6B5B; --accent-ink:#FF8E80;
+    --sans:'Noto Sans SC','PingFang SC',system-ui,sans-serif;
+    --mono:'JetBrains Mono','SF Mono',Menlo,monospace;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1280px;height:400px;overflow:hidden;background:#04060F}
+  .stage{
+    position:relative;width:1280px;height:400px;overflow:hidden;
+    background:linear-gradient(180deg,#04060F 0,#060A1C 20%,#0D1030 40%,#1A1540 58%,#2C1A42 72%,#4A2140 86%,#5B2638 100%);
+    font-family:var(--sans);color:var(--text);
+  }
+  canvas{position:absolute;inset:0}
+  /* sea + sunrise */
+  .sun{position:absolute;left:960px;bottom:-150px;width:520px;height:300px;transform:translateX(-50%);
+    background:radial-gradient(closest-side,rgb(255 150 120/.55),rgb(255 107 91/.18) 55%,transparent 100%);filter:blur(6px)}
+  .sea{position:absolute;left:0;right:0;bottom:0;height:46px;
+    background:linear-gradient(180deg,rgb(40 18 40/.0),rgb(18 10 30/.85) 30%,#0b0818 100%)}
+  .horizon{position:absolute;left:0;right:0;bottom:46px;height:1px;
+    background:linear-gradient(90deg,transparent,rgb(255 170 150/.45) 55%,rgb(255 200 180/.8) 75%,rgb(255 170 150/.45) 88%,transparent)}
+  .glint{position:absolute;left:960px;bottom:8px;width:200px;height:34px;transform:translateX(-50%);
+    background:repeating-linear-gradient(180deg,rgb(255 180 160/.35) 0 1px,transparent 1px 6px);
+    mask-image:radial-gradient(closest-side,#000,transparent);-webkit-mask-image:radial-gradient(closest-side,#000,transparent)}
+
+  .left{position:absolute;left:72px;top:64px;width:640px}
+  .brand{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:18px;color:var(--text3);letter-spacing:.04em}
+  .brand svg{width:32px;height:32px}
+  .brand b{color:var(--text);font-weight:500}
+  h1{margin-top:24px;font-size:56px;line-height:1.12;font-weight:900;letter-spacing:-.01em}
+  h1 .hl{white-space:nowrap;padding:0 4px;margin:0 -4px;border-radius:4px;
+    background:linear-gradient(transparent 62%,rgb(255 107 91/.62) 62%,rgb(255 107 91/.62) 90%,transparent 90%)}
+  .en{margin-top:18px;font-size:22px;line-height:1.5;color:var(--text2);font-weight:400}
+  .facts{margin-top:28px;display:flex;gap:20px;font-family:var(--mono);font-size:17px;color:var(--text3)}
+  .facts i{font-style:normal;color:var(--accent-ink)}
+
+  .cons{position:absolute;left:770px;top:34px;width:440px;height:300px}
+  .label{font-family:var(--sans);font-size:20px;font-weight:700;fill:var(--text)}
+  .sub{font-family:var(--mono);font-size:14px;fill:var(--text3)}
+</style>
+</head>
+<body>
+<div class="stage">
+  <canvas id="sky" width="2560" height="800" style="width:1280px;height:400px"></canvas>
+  <div class="sun"></div>
+  <div class="horizon"></div>
+  <div class="sea"></div>
+  <div class="glint"></div>
+
+  <div class="left">
+    <div class="brand">
+      <svg viewBox="0 0 26 26"><rect width="26" height="26" rx="7" fill="#16181d"/><path d="M7.5 17.5h11" fill="none" stroke="#ff6b5b" stroke-width="3" stroke-linecap="round"/></svg>
+      <span><b>添达 Tianda</b> &nbsp;·&nbsp; tianda.studio</span>
+    </div>
+    <h1>我是添达，<br><span class="hl"><span>用 AI 做软件</span></span>的博主。</h1>
+    <p class="en">Building apps and AI workflows — and filming how it's done.</p>
+    <div class="facts"><span><i>●</i> 武汉 Wuhan</span><span><i>●</i> 10 年开发</span><span><i>●</i> 3 个产品在做</span></div>
+  </div>
+
+  <svg class="cons" viewBox="0 0 440 300">
+    <defs><filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="6"/></filter></defs>
+    <g stroke="rgb(255 220 210/.28)" stroke-width="1.2" fill="none">
+      <line x1="210" y1="160" x2="70"  y2="104"/>
+      <line x1="210" y1="160" x2="372" y2="96"/>
+      <line x1="210" y1="160" x2="330" y2="250"/>
+    </g>
+    <line x1="210" y1="160" x2="84" y2="246" stroke="rgb(255 190 170/.4)" stroke-width="1.2" stroke-dasharray="4 5"/>
+
+    <circle cx="210" cy="160" r="16" fill="#A5B4FC" opacity=".35" filter="url(#glow)"/>
+    <circle cx="210" cy="160" r="6" fill="#A5B4FC"/>
+    <text class="label" x="210" y="198" text-anchor="middle" style="font-size:16px;fill:var(--text2)">tianda-api</text>
+
+    <circle cx="70" cy="104" r="20" fill="#FF7A6B" opacity=".45" filter="url(#glow)"/>
+    <circle cx="70" cy="104" r="7" fill="#FF7A6B"/><circle cx="70" cy="104" r="2.6" fill="#fff"/>
+    <text class="label" x="70" y="52" text-anchor="middle">添达 AI</text>
+    <text class="sub" x="70" y="74" text-anchor="middle">AI 实践指南</text>
+
+    <circle cx="372" cy="96" r="20" fill="#F5A524" opacity=".45" filter="url(#glow)"/>
+    <circle cx="372" cy="96" r="7" fill="#F5A524"/><circle cx="372" cy="96" r="2.6" fill="#fff"/>
+    <text class="label" x="372" y="44" text-anchor="middle">TalkReel</text>
+    <text class="sub" x="372" y="66" text-anchor="middle">iPhone 口播</text>
+
+    <circle cx="330" cy="250" r="20" fill="#5EEAD4" opacity=".45" filter="url(#glow)"/>
+    <circle cx="330" cy="250" r="7" fill="#5EEAD4"/><circle cx="330" cy="250" r="2.6" fill="#fff"/>
+    <text class="label" x="374" y="248" text-anchor="start" style="dominant-baseline:auto">Skills</text>
+    <text class="sub" x="374" y="268">开源</text>
+
+    <circle cx="84" cy="246" r="8" fill="none" stroke="rgb(255 190 170/.75)" stroke-width="1.4" stroke-dasharray="3 3"/>
+    <text class="label" x="84" y="282" text-anchor="middle" style="fill:var(--accent-ink);font-size:17px">下一颗：你的想法</text>
+  </svg>
+</div>
+<script>
+  // deterministic starfield (seeded), fades toward the horizon
+  const c=document.getElementById('sky'),x=c.getContext('2d');x.scale(2,2);
+  let s=20261213;const r=()=>(s=(s*1664525+1013904223)>>>0)/4294967296;
+  const W=1280,H=400,N=Math.round(W*H/1500);
+  for(let i=0;i<N;i++){
+    const px=r()*W,py=r()*(H-60),fade=1-py/(H-40);
+    const big=r()<.06,rad=big?1.3+r()*.7:.4+r()*.7,a=(.25+r()*.75)*fade;
+    x.beginPath();x.arc(px,py,rad,0,7);x.fillStyle=`rgba(255,${235+r()*20|0},${225+r()*30|0},${a})`;x.fill();
+    if(big&&a>.5){x.beginPath();x.arc(px,py,rad*4,0,7);x.fillStyle=`rgba(255,200,190,${a*.08})`;x.fill();}
+  }
+  // one shooting star
+  const g=x.createLinearGradient(640,52,712,80);g.addColorStop(0,'rgba(255,230,220,0)');g.addColorStop(1,'rgba(255,240,235,.85)');
+  x.strokeStyle=g;x.lineWidth=1.2;x.beginPath();x.moveTo(640,52);x.lineTo(712,80);x.stroke();
+</script>
+</body>
+</html>
