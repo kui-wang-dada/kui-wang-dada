@@ -6,7 +6,13 @@
   <a href="https://job.tianda.studio/"><img src="https://img.shields.io/badge/Work_with_me-job.tianda.studio-5EEAD4?style=flat-square&labelColor=0D1030" alt="Work with me: job.tianda.studio"></a>
 </p>
 
-### Hi, I'm Tianda 👋
+### 👋 Hi, I'm Tianda. Let's talk.
+
+- ✉️ **Email:** [kui.wang.fe@gmail.com](mailto:kui.wang.fe@gmail.com) (English or Chinese)
+- 💡 **Have an app idea?** Write it down at [job.tianda.studio](https://job.tianda.studio/idea/). If it's a fit, we build it together: you bring the idea and domain know-how, I cover development and launch, and we split revenue under a written contract.
+- 💬 **WeChat:** tap 「加微信聊聊」 on [tianda.studio](https://tianda.studio/)
+
+## About me
 
 I trained as a veterinarian, then spent 10 years writing code: React Native, WeChat mini programs, Python backends, DevOps. Now I build my own apps and AI workflows, film how I do it, and help people turn their ideas into software.
 
@@ -18,35 +24,31 @@ I trained as a veterinarian, then spent 10 years writing code: React Native, WeC
 |:-:|---|---|---|
 | <img src="./assets/dot-ai.svg" width="14" alt=""> | **[Tianda AI](https://ai.tianda.studio/)**<br><sub>添达 AI · website</sub> | A practical AI guide for everyone (in Chinese). Every chapter comes with a video showing how I actually use AI. | ![Live](https://img.shields.io/badge/Live-3FB950?style=flat-square) |
 | <img src="./assets/dot-talkreel.svg" width="14" alt=""> | **TalkReel**<br><sub>iPhone app</sub> | Turns what you want to say into a script you can read on camera, then helps you record it in takes and export a captioned video. | ![TestFlight soon](https://img.shields.io/badge/TestFlight_soon-E3A008?style=flat-square) |
-| <img src="./assets/dot-skills.svg" width="14" alt=""> | **[Skills](https://github.com/indie-dev-kevin/skills)**<br><sub>open source</sub> | A December 2026 snapshot of the Claude Code skills I use for my own products and client work. The continuously updated version comes with Tianda Pro. | ![Snapshot Dec 2026](https://img.shields.io/badge/Snapshot-Dec_2026-8B8496?style=flat-square) |
+| <img src="./assets/dot-skills.svg" width="14" alt=""> | **[Skills](#open-source-skills)**<br><sub>open source</sub> | Claude Code skills I use for my own products and client work: an orchestrator, plus four for software development. The continuously updated versions come with Tianda Pro. | ![Snapshot Dec 2026](https://img.shields.io/badge/Snapshot-Dec_2026-8B8496?style=flat-square) |
 | <img src="./assets/dot-api.svg" width="14" alt=""> | tianda-api<br><sub>shared backend</sub> | One backend behind all my products: accounts, feedback and credits, with memberships and payments next. | ![In progress](https://img.shields.io/badge/In_progress-A5B4FC?style=flat-square) |
 
 ## Open-source skills
 
-[![Stars](https://img.shields.io/github/stars/indie-dev-kevin/skills?style=flat-square&label=Stars&labelColor=0D1030&color=5EEAD4)](https://github.com/indie-dev-kevin/skills/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-A89BA8?style=flat-square&labelColor=0D1030)](https://github.com/indie-dev-kevin/skills/blob/main/LICENSE)
+Snapshots from December 2026. The continuously updated versions are in a private repo for [Tianda Pro](https://ai.tianda.studio/me/) members. Instructions inside the skills are in Chinese; Claude reads them fine in any language.
 
-The workflow I use to ship software with AI agents, as of December 2026. Use any skill on its own, or chain them:
+| Repo | What it is | Stars |
+|---|---|---|
+| [**tongchou**](https://github.com/indie-dev-kevin/tongchou) · orchestrate | Claude plans and reviews; coding, research and visual checks go to Codex, Gemini or headless Claude, with automatic fallback when a quota runs out and recoverable deletes. | [![Stars](https://img.shields.io/github/stars/indie-dev-kevin/tongchou?style=flat-square&label=%E2%98%85&labelColor=0D1030&color=5EEAD4)](https://github.com/indie-dev-kevin/tongchou/stargazers) |
+| [**skills**](https://github.com/indie-dev-kevin/skills) · software development | Four skills that take a project from client brief to sign-off: | [![Stars](https://img.shields.io/github/stars/indie-dev-kevin/skills?style=flat-square&label=%E2%98%85&labelColor=0D1030&color=5EEAD4)](https://github.com/indie-dev-kevin/skills/stargazers) |
 
 ```text
 xuqiu (spec)  →  sheji (design)  →  zhixing (build)  →  yanshou (acceptance)
 ```
 
-**`tongchou`** orchestrates the whole run: Claude plans and reviews, while coding, research and visual checks go to Codex or Gemini.
-
 | Skill | What it does |
 |---|---|
-| [`tongchou`](https://github.com/indie-dev-kevin/skills/tree/main/tongchou) · orchestrate | Claude owns goals, plans, review and reporting; the work is routed to Codex, Gemini or headless Claude, with automatic fallback when a quota runs out. |
-| [`sheji`](https://github.com/indie-dev-kevin/skills/tree/main/sheji) · design | A fixed 6-step design process: brief → research → 2–3 high-fidelity directions → design spec → key pages → self-check and independent review. |
 | [`xuqiu`](https://github.com/indie-dev-kevin/skills/tree/main/xuqiu) · spec | Breaks a project down before any code: requirements → PRD, decision log and a structured blueprint → tickets with assertions → task plan. |
+| [`sheji`](https://github.com/indie-dev-kevin/skills/tree/main/sheji) · design | A fixed 6-step design process: brief → research → 2–3 high-fidelity directions → design spec → key pages → self-check and independent review. |
 | [`zhixing`](https://github.com/indie-dev-kevin/skills/tree/main/zhixing) · build | Writes and locks acceptance tests first, has agents code in parallel worktrees, verifies and merges one by one, then runs independent QA. |
 | [`yanshou`](https://github.com/indie-dev-kevin/skills/tree/main/yanshou) · acceptance | Clients log issues in a shared sheet; AI triages them, fixes in batches, gets an independent review, deploys and writes the result back. |
 
-<sub>The skills and their docs are written in Chinese. This public version is frozen; the continuously updated one is in a private repo for <a href="https://ai.tianda.studio/me/">Tianda Pro</a> members.</sub>
+## Learn how I use AI
 
-## Work with me
-
-- **Have an idea for an app?** Write it down at [job.tianda.studio](https://job.tianda.studio/idea/). If it's a fit, we can build it together: you bring the idea and domain know-how, I cover development and launch, and we split revenue under a written contract.
-- **WeChat:** tap 「加微信聊聊」 on [tianda.studio](https://tianda.studio/).
-- **See how I use AI:** [ai.tianda.studio](https://ai.tianda.studio/) (in Chinese).
+[ai.tianda.studio](https://ai.tianda.studio/) (in Chinese): practical guides, each chapter with a video.
 
 <sub>Designed in the same "Daybreak" style as tianda.studio, using the sheji skill above.</sub>
