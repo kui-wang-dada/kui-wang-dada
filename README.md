@@ -18,14 +18,14 @@ I trained as a veterinarian, then spent 10 years writing code: React Native, WeC
 |:-:|---|---|---|
 | <img src="./assets/dot-ai.svg" width="14" alt=""> | **[Tianda AI](https://ai.tianda.studio/)**<br><sub>添达 AI · website</sub> | A practical AI guide for everyone (in Chinese). Every chapter comes with a video showing how I actually use AI. | ![Live](https://img.shields.io/badge/Live-3FB950?style=flat-square) |
 | <img src="./assets/dot-talkreel.svg" width="14" alt=""> | **TalkReel**<br><sub>iPhone app</sub> | Turns what you want to say into a script you can read on camera, then helps you record it in takes and export a captioned video. | ![TestFlight soon](https://img.shields.io/badge/TestFlight_soon-E3A008?style=flat-square) |
-| <img src="./assets/dot-skills.svg" width="14" alt=""> | **[Skills](https://github.com/indie-dev-kevin/skills)**<br><sub>open source</sub> | The Claude Code skills I use every day, for my own products and client work. | ![Active](https://img.shields.io/badge/Active-3FB950?style=flat-square) |
+| <img src="./assets/dot-skills.svg" width="14" alt=""> | **[Skills](https://github.com/indie-dev-kevin/skills)**<br><sub>open source</sub> | A December 2026 snapshot of the Claude Code skills I use for my own products and client work. The continuously updated version comes with Tianda Pro. | ![Snapshot Dec 2026](https://img.shields.io/badge/Snapshot-Dec_2026-8B8496?style=flat-square) |
 | <img src="./assets/dot-api.svg" width="14" alt=""> | tianda-api<br><sub>shared backend</sub> | One backend behind all my products: accounts, feedback and credits, with memberships and payments next. | ![In progress](https://img.shields.io/badge/In_progress-A5B4FC?style=flat-square) |
 
 ## Open-source skills
 
 [![Stars](https://img.shields.io/github/stars/indie-dev-kevin/skills?style=flat-square&label=Stars&labelColor=0D1030&color=5EEAD4)](https://github.com/indie-dev-kevin/skills/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-A89BA8?style=flat-square&labelColor=0D1030)](https://github.com/indie-dev-kevin/skills/blob/main/LICENSE)
 
-The workflow I use to ship software with AI agents. Use any skill on its own, or chain them:
+The workflow I use to ship software with AI agents, as of December 2026. Use any skill on its own, or chain them:
 
 ```text
 xuqiu (spec)  →  sheji (design)  →  zhixing (build)  →  yanshou (acceptance)
@@ -41,7 +41,7 @@ xuqiu (spec)  →  sheji (design)  →  zhixing (build)  →  yanshou (acceptanc
 | [`zhixing`](https://github.com/indie-dev-kevin/skills/tree/main/zhixing) · build | Writes and locks acceptance tests first, has agents code in parallel worktrees, verifies and merges one by one, then runs independent QA. |
 | [`yanshou`](https://github.com/indie-dev-kevin/skills/tree/main/yanshou) · acceptance | Clients log issues in a shared sheet; AI triages them, fixes in batches, gets an independent review, deploys and writes the result back. |
 
-<sub>The skills and their docs are written in Chinese.</sub>
+<sub>The skills and their docs are written in Chinese. This public version is frozen; the continuously updated one is in a private repo for <a href="https://ai.tianda.studio/me/">Tianda Pro</a> members.</sub>
 
 ## Work with me
 
