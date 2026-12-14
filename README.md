@@ -24,16 +24,16 @@ I trained as a veterinarian, then spent 10 years writing code: React Native, WeC
 |:-:|---|---|---|
 | <img src="./assets/dot-ai.svg" width="14" alt=""> | **[Tianda AI](https://ai.tianda.studio/)**<br><sub>添达 AI · website</sub> | A practical AI guide for everyone (in Chinese). Every chapter comes with a video showing how I actually use AI. | ![Live](https://img.shields.io/badge/Live-3FB950?style=flat-square) |
 | <img src="./assets/dot-talkreel.svg" width="14" alt=""> | **TalkReel**<br><sub>iPhone app</sub> | Turns what you want to say into a script you can read on camera, then helps you record it in takes and export a captioned video. | ![TestFlight soon](https://img.shields.io/badge/TestFlight_soon-E3A008?style=flat-square) |
-| <img src="./assets/dot-skills.svg" width="14" alt=""> | **[Skills](#open-source-skills)**<br><sub>open source</sub> | Claude Code skills I use for my own products and client work: an orchestrator, plus four for software development. The continuously updated versions come with Tianda Pro. | ![Snapshot Dec 2026](https://img.shields.io/badge/Snapshot-Dec_2026-8B8496?style=flat-square) |
-| <img src="./assets/dot-api.svg" width="14" alt=""> | tianda-api<br><sub>shared backend</sub> | One backend behind all my products: accounts, feedback and credits, with memberships and payments next. | ![In progress](https://img.shields.io/badge/In_progress-A5B4FC?style=flat-square) |
+| <img src="./assets/dot-skills.svg" width="14" alt=""> | **[Skills](#open-source-skills)**<br><sub>open source</sub> | Claude Code skills I use for my own products and client work: an orchestrator, plus four for software development. Free editions here; the full Pro edition comes with Tianda Pro. | ![Live](https://img.shields.io/badge/Live-3FB950?style=flat-square) |
+| <img src="./assets/dot-api.svg" width="14" alt=""> | tianda-api<br><sub>shared backend</sub> | One backend behind all my products: accounts, feedback, credits and Tianda Pro memberships. | ![Live](https://img.shields.io/badge/Live-3FB950?style=flat-square) |
 
 ## Open-source skills
 
-Snapshots from December 2026. The continuously updated versions are in a private repo for [Tianda Pro](https://ai.tianda.studio/me/) members. Instructions inside the skills are in Chinese; Claude reads them fine in any language.
+These are the free editions, regenerated from the Pro edition on every release. [Tianda Pro](https://ai.tianda.studio/me/) members download the full Pro edition from their account page. Instructions inside the skills are in Chinese; Claude reads them fine in any language.
 
 | Repo | What it is | Stars |
 |---|---|---|
-| [**tongchou**](https://github.com/indie-dev-kevin/tongchou) · orchestrate | Claude plans and reviews; coding, research and visual checks go to Codex, Gemini or headless Claude, with automatic fallback when a quota runs out and recoverable deletes. | [![Stars](https://img.shields.io/github/stars/indie-dev-kevin/tongchou?style=flat-square&label=%E2%98%85&labelColor=0D1030&color=5EEAD4)](https://github.com/indie-dev-kevin/tongchou/stargazers) |
+| [**tongchou**](https://github.com/indie-dev-kevin/tongchou) · orchestrate | Claude plans and reviews; coding goes to Codex, reviews go to a different model, and deletes are recoverable. Pro adds routing across several models, automatic fallback when a quota runs out, and batch dispatch. | [![Stars](https://img.shields.io/github/stars/indie-dev-kevin/tongchou?style=flat-square&label=%E2%98%85&labelColor=0D1030&color=5EEAD4)](https://github.com/indie-dev-kevin/tongchou/stargazers) |
 | [**skills**](https://github.com/indie-dev-kevin/skills) · software development | Four skills that take a project from client brief to sign-off: | [![Stars](https://img.shields.io/github/stars/indie-dev-kevin/skills?style=flat-square&label=%E2%98%85&labelColor=0D1030&color=5EEAD4)](https://github.com/indie-dev-kevin/skills/stargazers) |
 
 ```text
@@ -44,7 +44,7 @@ xuqiu (spec)  →  sheji (design)  →  zhixing (build)  →  yanshou (acceptanc
 |---|---|
 | [`xuqiu`](https://github.com/indie-dev-kevin/skills/tree/main/xuqiu) · spec | Breaks a project down before any code: requirements → PRD, decision log and a structured blueprint → tickets with assertions → task plan. |
 | [`sheji`](https://github.com/indie-dev-kevin/skills/tree/main/sheji) · design | A fixed 6-step design process: brief → research → 2–3 high-fidelity directions → design spec → key pages → self-check and independent review. |
-| [`zhixing`](https://github.com/indie-dev-kevin/skills/tree/main/zhixing) · build | Writes and locks acceptance tests first, has agents code in parallel worktrees, verifies and merges one by one, then runs independent QA. |
+| [`zhixing`](https://github.com/indie-dev-kevin/skills/tree/main/zhixing) · build | Writes and locks acceptance tests first, has an agent write the code, verifies it, then runs independent QA. Pro adds parallel tickets in separate worktrees. |
 | [`yanshou`](https://github.com/indie-dev-kevin/skills/tree/main/yanshou) · acceptance | Clients log issues in a shared sheet; AI triages them, fixes in batches, gets an independent review, deploys and writes the result back. |
 
 ## Learn how I use AI
