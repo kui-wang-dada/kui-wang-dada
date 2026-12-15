@@ -27,14 +27,14 @@ I trained as a veterinarian, then spent 10 years writing code: React Native, WeC
 | <img src="./assets/dot-skills.svg" width="14" alt=""> | **[Skills](#open-source-skills)**<br><sub>open source</sub> | Claude Code skills I use for my own products and client work: an orchestrator, plus four for software development. Free editions here; the full Pro edition comes with Tianda Pro. | ![Live](https://img.shields.io/badge/Live-3FB950?style=flat-square) |
 | <img src="./assets/dot-api.svg" width="14" alt=""> | tianda-api<br><sub>shared backend</sub> | One backend behind all my products: accounts, feedback, credits and Tianda Pro memberships. | ![Live](https://img.shields.io/badge/Live-3FB950?style=flat-square) |
 
-## Open-source skills
+## Open-source skills, one repo per guide
 
-These are the free editions, regenerated from the Pro edition on every release. [Tianda Pro](https://ai.tianda.studio/me/) members download the full Pro edition from their account page. Instructions inside the skills are in Chinese; Claude reads them fine in any language.
+One public repo per guide on [ai.tianda.studio](https://ai.tianda.studio/), named after the guide: the guide explains each step, the repo holds the tools it uses. These are the free editions, regenerated from the Pro edition on every release. [Tianda Pro](https://ai.tianda.studio/me/) members download the full Pro edition from their account page. Instructions inside the skills are in Chinese; Claude reads them fine in any language.
 
-| Repo | What it is | Stars |
-|---|---|---|
-| [**tongchou**](https://github.com/indie-dev-kevin/tongchou) · orchestrate | Claude plans and reviews; coding goes to Codex, reviews go to a different model, and deletes are recoverable. Pro adds routing across several models, automatic fallback when a quota runs out, and batch dispatch. | [![Stars](https://img.shields.io/github/stars/indie-dev-kevin/tongchou?style=flat-square&label=%E2%98%85&labelColor=0D1030&color=5EEAD4)](https://github.com/indie-dev-kevin/tongchou/stargazers) |
-| [**skills**](https://github.com/indie-dev-kevin/skills) · software development | Four skills that take a project from client brief to sign-off: | [![Stars](https://img.shields.io/github/stars/indie-dev-kevin/skills?style=flat-square&label=%E2%98%85&labelColor=0D1030&color=5EEAD4)](https://github.com/indie-dev-kevin/skills/stargazers) |
+| Repo | Guide | What's inside | Stars |
+|---|---|---|---|
+| [**ai-practice**](https://github.com/indie-dev-kevin/ai-practice) | [AI best practices](https://ai.tianda.studio/guides/ai-practice/) | [`tongchou`](https://github.com/indie-dev-kevin/ai-practice/tree/main/tongchou) · orchestrate: Claude plans and reviews; coding goes to Codex, reviews go to a different model, and deletes are recoverable. Pro adds routing across several models, automatic fallback when a quota runs out, and batch dispatch. | [![Stars](https://img.shields.io/github/stars/indie-dev-kevin/ai-practice?style=flat-square&label=%E2%98%85&labelColor=0D1030&color=5EEAD4)](https://github.com/indie-dev-kevin/ai-practice/stargazers) |
+| [**build-software**](https://github.com/indie-dev-kevin/build-software) | [Building maintainable software with AI](https://ai.tianda.studio/guides/build-software/) | Four skills that take a project from client brief to sign-off, listed below. | [![Stars](https://img.shields.io/github/stars/indie-dev-kevin/build-software?style=flat-square&label=%E2%98%85&labelColor=0D1030&color=5EEAD4)](https://github.com/indie-dev-kevin/build-software/stargazers) |
 
 ```text
 xuqiu (spec)  →  sheji (design)  →  zhixing (build)  →  yanshou (acceptance)
@@ -42,10 +42,10 @@ xuqiu (spec)  →  sheji (design)  →  zhixing (build)  →  yanshou (acceptanc
 
 | Skill | What it does |
 |---|---|
-| [`xuqiu`](https://github.com/indie-dev-kevin/skills/tree/main/xuqiu) · spec | Breaks a project down before any code: requirements → PRD, decision log and a structured blueprint → tickets with assertions → task plan. |
-| [`sheji`](https://github.com/indie-dev-kevin/skills/tree/main/sheji) · design | A fixed 6-step design process: brief → research → 2–3 high-fidelity directions → design spec → key pages → self-check and independent review. |
-| [`zhixing`](https://github.com/indie-dev-kevin/skills/tree/main/zhixing) · build | Writes and locks acceptance tests first, has an agent write the code, verifies it, then runs independent QA. Pro adds parallel tickets in separate worktrees. |
-| [`yanshou`](https://github.com/indie-dev-kevin/skills/tree/main/yanshou) · acceptance | Clients log issues in a shared sheet; AI triages them, fixes in batches, gets an independent review, deploys and writes the result back. |
+| [`xuqiu`](https://github.com/indie-dev-kevin/build-software/tree/main/xuqiu) · spec | Breaks a project down before any code: requirements → PRD, decision log and a structured blueprint → tickets with assertions → task plan. |
+| [`sheji`](https://github.com/indie-dev-kevin/build-software/tree/main/sheji) · design | A fixed 6-step design process: brief → research → 2–3 high-fidelity directions → design spec → key pages → self-check and independent review. |
+| [`zhixing`](https://github.com/indie-dev-kevin/build-software/tree/main/zhixing) · build | Writes and locks acceptance tests first, has an agent write the code, verifies it, then runs independent QA. Pro adds parallel tickets in separate worktrees. |
+| [`yanshou`](https://github.com/indie-dev-kevin/build-software/tree/main/yanshou) · acceptance | Clients log issues in a shared sheet; AI triages them, fixes in batches, gets an independent review, deploys and writes the result back. |
 
 ## Learn how I use AI
 
